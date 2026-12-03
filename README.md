@@ -64,4 +64,6 @@ proyecto-integrador-final/
 [Pegar aquí el enlace del video de YouTube (no listado) o Google Drive]
 
 ## Declaración de uso de IA
-Declaro que he utilizado herramientas de IA para generar el esqueleto del código, traducir los algoritmos a código y crear los diagramas Mermaid. Todo el código ha sido verificado y adaptado por mi cuenta. Adjunto los prompts utilizados como evidencia en la carpeta /prompts.
+Declaro que he utilizado herramientas de IA para generar el esqueleto del código Junto a Claude Y Gemeni como apoyo de el esqueleto lo demas en marmaid y capturas dentro del codigo fue hecho por mi y mis compaeñeros
+Promts Utilizados:
+Necesito que me ayudes a hacer una libreria de utiliria para usar el mi proyecto del archivo Main y generar la libreria sin errores 
