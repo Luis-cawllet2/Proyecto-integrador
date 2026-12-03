@@ -1,0 +1,38 @@
+flowchart TD
+    A([Inicio]) --> B["hash_guardado = vacío<br/>opcion = 0"]
+    B --> C{"¿opcion es diferente de 3?"}
+    C -- No --> Z([Fin])
+    C -- Sí --> D[/Mostrar menú y leer opción/]
+    D --> E{"¿Es un número?<br/>try / except"}
+    E -- No --> F[/Mostrar error/]
+    F --> C
+    E -- Sí --> G{"¿Qué opción es?"}
+
+    G -- "1" --> H[/Leer contraseña/]
+    H --> I["errores = validar_contrasena(contrasena)"]
+    I --> J{"¿Hay errores?"}
+    J -- Sí --> K[/Mostrar errores/]
+    K --> H
+    J -- No --> L["hash_guardado = generar_hash(contrasena)"]
+    L --> M[/Mostrar contraseña válida/]
+    M --> C
+
+    G -- "2" --> N{"¿Hay hash guardado?"}
+    N -- No --> O[/Mostrar: primero crea una contraseña/]
+    O --> C
+    N -- Sí --> P["intentos = 0"]
+    P --> Q{"¿intentos menor a 3?"}
+    Q -- No --> R[/Mostrar cuenta bloqueada/]
+    R --> C
+    Q -- Sí --> S[/Leer contraseña/]
+    S --> T["intentos = intentos + 1"]
+    T --> U{"verificar_login(contrasena, hash_guardado)"}
+    U -- True --> V[/Mostrar acceso concedido/]
+    V --> C
+    U -- False --> W[/Mostrar intentos restantes/]
+    W --> Q
+
+    G -- "3" --> X[/Mostrar Hasta luego/]
+    X --> C
+    G -- "Otra" --> Y[/Mostrar opción no válida/]
+    Y --> C
