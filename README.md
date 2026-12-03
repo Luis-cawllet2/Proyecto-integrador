@@ -6,7 +6,6 @@
 
 ## Integrantes del equipo
 - Luis Daniel Lopez Rivera
-- Emiliano Fregoso Chavez
 - Kevin jaziel Mendoza Ledesma
 
 ## Descripción del proyecto
