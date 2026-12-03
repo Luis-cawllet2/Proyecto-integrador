@@ -6,7 +6,8 @@
 
 ## Integrantes del equipo
 - Luis Daniel Lopez Rivera
-- [Nombre del compañero/a]
+- Emiliano Fregoso Chavez
+- Kevin jaziel Mendoza Ledesma
 
 ## Descripción del proyecto
 Muchas personas usan contraseñas fáciles de adivinar. Este programa ayuda a crear contraseñas más seguras y simula cómo funciona un inicio de sesión:
