@@ -50,14 +50,13 @@ Contiene el menú principal (con `while`), la creación de la contraseña (valid
 ```
 proyecto-integrador-final/
 ├── README.md
-├── main.py
-├── utilidades.py
+├── capturas
+├── mermaid/
 ├── capturas/
-├── diagramas/
-│   ├── main.mermaid
-│   └── utilerias.mermaid
-└── prompts/
-    └── prompts_utilizados.txt
+├── proyecto intregrador
+│   ├── main.py
+│   └── utilerias.py
+
 ```
 
 ## Video de la exposición
