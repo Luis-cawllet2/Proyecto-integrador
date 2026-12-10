@@ -60,7 +60,8 @@ proyecto-integrador-final/
 ```
 
 ## Video de la exposición
-https://studio.youtube.com/video/r_qNKk4C-wE/edit
+https://youtu.be/r_qNKk4C-wE
+
 ## Declaración de uso de IA
 Declaro que he utilizado herramientas de IA para generar el esqueleto del código las ias que utilice fueron Claude Y gemeni Pro
 se usaron para ayudar a este mermaid para hacerlo mas bueno ala vista ayudandome en el estilo que tiene y como se ve dentro del github
